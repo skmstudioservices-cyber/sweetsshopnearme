@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sweetsshopnearme.pages.dev/sitemap.xml

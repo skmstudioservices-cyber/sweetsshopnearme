@@ -1,0 +1,69 @@
+{
+  "origin": "https://sweetsshopnearme.pages.dev",
+  "siteName": "Sweet Shops Near Me",
+  "slug": "indian-sweets-buying-and-storage-guide",
+  "categoryLabel": "sweet shop",
+  "kicker": "Indian sweets buying guide",
+  "title": "Buying Indian Sweets: Freshness, Ingredients, Allergens and Storage",
+  "description": "Compare nearby sweet shops with a practical checklist for freshness, ingredients, allergens, packaging, transport and safe storage of Indian sweets.",
+  "intro": "A sweet shop search should help you compare choice and convenience, but product quality depends on the item, preparation date, handling and storage. Ask clear questions before buying, especially when ordering for guests or someone with a food allergy.",
+  "guideCardTitle": "Sweet shop guide: freshness, allergens and storage",
+  "guideCardDescription": "Know what to ask about ingredients, preparation, packaging and transport before buying sweets.",
+  "sections": [
+    {
+      "heading": "Check freshness and handling at the counter",
+      "body": "Different sweets have different shelf lives. Milk-based, cream-filled and syrup-heavy items need more careful temperature and handling checks than many dry sweets. Look for clean serving tools, covered display cases and clear separation between products. Ask when a perishable item was prepared and how it should be transported and stored.",
+      "points": [
+        "Ask for the preparation or packing date where relevant.",
+        "Choose sealed packaging for travel and gifting.",
+        "Check that chilled items are kept under suitable refrigeration.",
+        "Avoid products with damaged packaging or visible spoilage."
+      ]
+    },
+    {
+      "heading": "Ask about ingredients and allergens",
+      "body": "Indian sweets may contain milk, nuts, gluten-containing flour, sesame, soy or other ingredients. Recipes vary between shops and batches. If an ingredient could trigger an allergy, ask staff to check the exact product and preparation area; do not assume 'plain' or 'traditional' means allergen-free. For a serious allergy, avoid a product if cross-contact cannot be ruled out.",
+      "points": [
+        "Ask whether the item contains milk, nuts, wheat, sesame or other allergens.",
+        "Ask about shared utensils and preparation surfaces if cross-contact matters.",
+        "Confirm whether colours, flavours or preservatives are used.",
+        "For gifting, label mixed boxes with item names and ingredient information."
+      ]
+    },
+    {
+      "heading": "Choose packaging and storage for the journey",
+      "body": "Heat, sunlight and travel time can affect texture and quality. Ask the shop which items are suitable for same-day travel and which require refrigeration. Follow the storage advice on the pack and consume perishable products within the stated period. Do not rely on a generic shelf-life estimate for every sweet or climate.",
+      "points": [
+        "Use insulated packaging for chilled products on longer journeys.",
+        "Keep syrup sweets upright to reduce leakage.",
+        "Store products according to the shop's label or written advice.",
+        "Keep purchase details if you need to follow up about a batch."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How can I tell whether sweets are fresh?",
+      "a": "Ask when the batch was prepared, inspect packaging and display hygiene, and follow the shop's storage advice. Appearance alone cannot guarantee food safety."
+    },
+    {
+      "q": "Which Indian sweets need refrigeration?",
+      "a": "Many milk- and cream-based items require cooler storage, but requirements vary by recipe and packaging. Follow the label or shop's specific advice."
+    },
+    {
+      "q": "How do I buy sweets for someone with a nut allergy?",
+      "a": "Ask for ingredient and cross-contact information for the exact batch. If the shop cannot confirm its process, do not treat it as safe for someone with a serious allergy."
+    },
+    {
+      "q": "Can sweets be carried on a long journey?",
+      "a": "Choose items and packaging suited to the travel duration and temperature. Ask the shop for item-specific advice and avoid leaving perishable sweets in a hot vehicle."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Food Safety and Standards Authority of India",
+      "url": "https://www.fssai.gov.in/",
+      "note": "Food safety regulations and consumer information."
+    }
+  ]
+}

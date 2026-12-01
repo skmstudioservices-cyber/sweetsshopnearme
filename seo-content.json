@@ -65,5 +65,66 @@
       "url": "https://www.fssai.gov.in/",
       "note": "Food safety regulations and consumer information."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "indian-sweets-freshness-ingredients-storage-and-gifting-guide",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "sweet shop",
+      "title": "Buying Indian Sweets: Freshness, Ingredients, Storage and Gift Packaging",
+      "description": "Choose sweets with practical checks for freshness, ingredients, allergens, storage, quantity, packaging and safe transport.",
+      "intro": "A sweets-shop map listing helps you discover outlets, but it does not confirm today's preparation batch, stock or storage conditions. Ask about ingredients and freshness, especially for milk-based sweets, gifts or products that need refrigeration.",
+      "sections": [
+        {
+          "heading": "Check freshness and storage conditions",
+          "body": "Different sweets have different shelf lives and storage needs. Ask when the batch was prepared and how the product should be stored after purchase. Chilled or milk-based items may need prompt refrigeration, while dry sweets can still be affected by heat, moisture and damaged packaging.",
+          "points": [
+            "Ask about preparation date and recommended shelf life.",
+            "Check display temperature and packaging condition where relevant.",
+            "Plan transport and storage for perishable sweets."
+          ]
+        },
+        {
+          "heading": "Ask about ingredients and dietary needs",
+          "body": "Names and colours do not reveal every ingredient. Ask staff about nuts, dairy, gluten or other ingredients when allergies or dietary preferences matter. For a serious allergy, avoid a product if the shop cannot explain ingredients or cross-contact practices clearly.",
+          "points": [
+            "Ask for ingredient details when allergies or dietary restrictions matter.",
+            "Check whether mixed assortments contain nuts or other allergens.",
+            "Avoid guessing from appearance or product names."
+          ]
+        },
+        {
+          "heading": "Confirm quantity, gifting and transport",
+          "body": "For a gift or celebration, confirm the assortment, weight, price, box size and collection time. Ask whether the packaging is suitable for travel and whether a chilled product can be transported safely. Keep the receipt and check the order before leaving.",
+          "points": [
+            "Confirm assortment, weight and price before paying.",
+            "Ask for packaging suited to the journey and product type.",
+            "Check the order and retain the receipt at collection."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can a sweets-shop listing confirm what is fresh today?",
+          "a": "No. Daily batches and stock change. Contact the shop for current availability and preparation details."
+        },
+        {
+          "q": "How should I store milk-based sweets?",
+          "a": "Follow the shop's storage and use-by guidance, and refrigerate products when instructed."
+        },
+        {
+          "q": "How can I check for nut or dairy allergens?",
+          "a": "Ask staff for ingredient and cross-contact details. Do not rely only on the sweet's name or appearance."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Food Safety and Standards Authority of India",
+          "url": "https://www.fssai.gov.in/",
+          "note": "Official food-safety information."
+        }
+      ]
+    }
   ]
 }
